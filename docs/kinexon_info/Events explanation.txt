@@ -1,5 +1,0 @@
-Bzgl Events: 
-Accel / Decel
-An acceleration event is triggered when a player maintains an acceleration over +/-0.9 m/s² for a minimum duration of 1 seconds. The following related metrics are provided for each acceleration: - Duration of the acceleration (in s). - Distance covered (in m or ft). - Maximum acceleration (in m/s² or ft/s²). - Maximum Speed (in m/s ft/s). - Total Speed Change - Acceleration category (classified by average acceleration). Check the acceleration metric for the acceleration category thresholds.
-Sprint 
-A sprint event is triggered when a player maintains a speed over 5.55 m/s for a minimum duration of 1 s. The following related metrics are provided for each sprint: - Duration of the sprint (in s). - Distance covered. - Maximum Speed. - Sprint category (classified by average speed). Check the sprint metric for the sprint category thresholds.
