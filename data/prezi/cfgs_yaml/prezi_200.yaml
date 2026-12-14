@@ -1,0 +1,55 @@
+# Project metadata
+project_name: IMU Hockey Classification
+run_name: base
+base_dir: "../../data/prezi"
+
+# Data and session settings
+sessions: ["1", "2", "3", "4", "5", "6"]
+
+npz:
+  event_dir: "../../data/events_merged_aligned"
+  win_size: 200
+  resamples_per_event: 5
+  ratio_event: 1
+  feature_cols: [
+    'accelerometer x', 'accelerometer y', 'accelerometer z',
+    'gyroscope x', 'gyroscope y', 'gyroscope z',
+    'quaternion 1', 'quaternion i', 'quaternion j', 'quaternion k'
+    ]
+  target_events:
+    acc: acceleration_event_aligned
+    dec: deceleration_event_aligned
+    sprint: sprint_event_aligned
+  freq_labelling: False
+  event_align: 0
+  min_event_test_fraction: 0.13
+
+
+train_split:
+  type: "session"
+  test_sess: [3]
+  val_sess: [2]
+  standardize: False
+  test_stride: 50
+  val_stride: 300
+  test_num_players: None
+  test_max_obs_per_player: 10000000000000000000000000
+
+hyperparams:
+  lr: 0.001
+  weight_decay: 0.0001
+  batch_size: 32
+  epochs: 100
+  patience: 6
+  min_delta: 0.001
+  dropout: 0.3
+  num_filters: 64
+  num_files_per_group: 30
+  max_zero_mask_fraction: 1
+  early_stopping_metric: macro_f1 #val_loss
+  max_or_min: 'max' # 'min' for val_loss, 'max' for macro_f1
+  max_non_event_fraction: 0.2
+
+# Loss function config
+loss:
+  type: "BCEWithLogitsLoss"

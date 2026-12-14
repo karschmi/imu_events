@@ -1,0 +1,3 @@
+- What is players_all in the prepare_data function used for? 
+- Why (n_samples - window_size + 1) in the segment_player function?
+- 

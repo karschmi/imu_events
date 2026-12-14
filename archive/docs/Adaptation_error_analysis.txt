@@ -1,0 +1,13 @@
+import error_csv
+
+
+# Now concatenate the list
+predictions = torch.cat(pred_list)
+
+predictions = predictions.to(device)
+
+meta_data = retrieve_meta_data(test_set, test_players)
+
+csv_error_players(seq_ytest, predictions, meta_data)
+
+meta_data.shape, seq_ytest.shape, predictions.shape

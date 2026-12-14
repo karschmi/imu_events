@@ -1,0 +1,14 @@
+1. Was sind am Ende unsere Zielvariablen:
+
+Die 9 Events in der export-match.csv (Acceleration, Jump, Sprints, Change of Direction,...)
++ Ggf die Meta-Informationen über das Event die in den Spalten rechts davon abgebildet sind.
++ Anscheinend ist Schätzung auf Basis der IMU Daten bei z.B. Basketball, Handball schon ganz gut. Aber besonders bei Hockey nicht (Eislaufen andere Bewegungsmuster)
+
+2. Problem mergen von Export-match.csv und inertial.csv 
+
+Normalerweise "Name"-Spalte nicht geschwärzt, dann kann diese als index benutzt werden
+René wird ein OneDrive Ordner bereitstellen mit (mehr) Daten wo diese Schwärzung der Namensspalte eindeutige Relationen ermöglicht
+
+3. Welcher Schätzalgo wird jetzt momentan benutzt?
+
+René fragt mal nach und gibt dann Bescheid.

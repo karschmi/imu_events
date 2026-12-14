@@ -1,0 +1,19 @@
+## Meeting 21.05
+
+
+#1 Update
+	3 Ansätze ausprobiert (Positionsdaten auf Basis physischer Eigenschaften, Acc/Speed predicten, Events erkennen
+	Keine der Ansätze hat eine gute Performance (nicht erheblich besser als naive Methoden)
+	Haben bereits erhebliche Zeit reingesteckt
+	Deswegen bei uns checken: Haben wir Daten richtig verstanden?
+
+#2 Mögliche Probleme
+	- Trainieren Modell auf Basis von Modelldaten (müssen Funktionsweise des Modells verstehen) (siehe Event Bilder)
+	- Eishockey als speziell schwierige Sportart (?)
+
+#3 Fragen
+	- Siehe .png
+	- Selbes Trainingssetup wurde schon bei anderen Sportarten gemacht?
+
+#4 Nächste Schritte
+	- Problem: Wenn 
