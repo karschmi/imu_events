@@ -200,3 +200,6 @@ data/raw/bball/positions_to_long.ipynb
 
 # Pipeline run outputs
 runs/
+
+# Agent instructions
+CLAUDE.md

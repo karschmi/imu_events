@@ -168,12 +168,12 @@ def load_data(
             continue
 
         if inertial:
-            df = pd.read_csv(paths["inertial"], sep=";", dtype=inertial_dtypes if use_dtypes else inertial_bball_dtypes)
+            df = pd.read_csv(paths["inertial"], sep=";", dtype=inertial_dtypes if use_dtypes else inertial_bball_dtypes, engine="pyarrow")
             df["session"] = sess
             containers["inertial"].append(df)
 
         if positions:
-            df = pd.read_csv(paths["positions"], sep=";", dtype=positions_dtypes if use_dtypes else positions_bball_dtypes)
+            df = pd.read_csv(paths["positions"], sep=";", dtype=positions_dtypes if use_dtypes else positions_bball_dtypes, engine="pyarrow")
             df["session"] = sess
             containers["positions"].append(df)
 
@@ -269,12 +269,12 @@ def load_preprocessed_data(
             continue
 
         if inertial:
-            df = pd.read_csv(paths["inertial"], sep=",")
+            df = pd.read_csv(paths["inertial"], sep=",", engine="pyarrow")
             df["session"] = sess
             containers["inertial"].append(df)
 
         if positions:
-            df = pd.read_csv(paths["positions"], sep=";", dtype=positions_dtypes)
+            df = pd.read_csv(paths["positions"], sep=";", dtype=positions_dtypes, engine="pyarrow")
             df["session"] = sess
             containers["positions"].append(df)
 
@@ -370,12 +370,12 @@ def load_preprocessed_data(
             continue
 
         if inertial:
-            df = pd.read_csv(paths["inertial"], sep=",")
+            df = pd.read_csv(paths["inertial"], sep=",", engine="pyarrow")
             df["session"] = sess
             containers["inertial"].append(df)
 
         if positions:
-            df = pd.read_csv(paths["positions"], sep=";")
+            df = pd.read_csv(paths["positions"], sep=";", engine="pyarrow")
             df["session"] = sess
             containers["positions"].append(df)
 
