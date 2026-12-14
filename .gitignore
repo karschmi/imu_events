@@ -197,3 +197,6 @@ mykeys/
 .pyc
 PresentationConsulting_final.pdf
 data/raw/bball/positions_to_long.ipynb
+
+# Pipeline run outputs
+runs/
